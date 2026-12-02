@@ -1,0 +1,19 @@
+# Raw provider cache: reproducible via fetch_region_data.py
+data/_raw_cache/
+
+# Generated reports
+docs/validation_report.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Outputs are large; the pipeline regenerates them
+renders/*.mp4
+renders/*.blend
+renders/*.png
+
+# OS
+Thumbs.db
+desktop.ini

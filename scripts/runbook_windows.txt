@@ -1,0 +1,12 @@
+STEP 1
+Isi folder data dan assets.
+
+STEP 2
+Buka PowerShell di folder project ini.
+
+STEP 3
+Jalankan:
+python .\scriptsalidate_project.py
+
+STEP 4
+Jika file wajib sudah ada, buka Blender dan jalankan Astra/Codex dengan folder ini sebagai project.

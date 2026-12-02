@@ -1,0 +1,7 @@
+Letakkan file berikut di folder ini:
+boundary_region.geojson
+districts.geojson
+buildings.geojson
+roads.geojson
+water_coast.geojson
+business_poi.geojson
